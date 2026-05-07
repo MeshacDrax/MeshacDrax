@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="StayEase helps guests browse and book short stays, Airbnb-style homes, and long-term rentals with M-Pesa and card payment options."
+    />
+    <meta name="theme-color" content="#F9F7F4" />
+    <title>StayEase | Short-term and long-term property booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+    <header class="site-header">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="StayEase home">
+          <span class="brand-mark">SE</span>
+          <span>StayEase</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
+          <span class="sr-only">Toggle navigation</span>
+          ☰
+        </button>
+        <div class="nav-links" id="primary-menu">
+          <a href="#home">Home</a>
+          <a href="#listings">Listings</a>
+          <a href="#detail">Property</a>
+          <a href="#checkout">Checkout</a>
+          <a href="#dashboard">Dashboard</a>
+        </div>
+        <div class="nav-actions">
+          <button class="ghost-button theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+          <a class="primary-button" href="#listings">Start booking</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section" id="home" aria-labelledby="home-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Short stays • Long leases • Easy payments</p>
+          <h1 id="home-title">Book beautiful homes with calm confidence.</h1>
+          <p class="hero-text">
+            Discover airy apartments, family villas, studios, and beachfront escapes. Pay instantly with
+            M-Pesa STK Push or choose a secure card fallback.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button large" href="#listings">Browse homes</a>
+            <a class="secondary-button large" href="#checkout">Try checkout</a>
+          </div>
+        </div>
+
+        <form class="search-card reveal" aria-label="Search stays">
+          <label>
+            Location
+            <input type="text" name="location" placeholder="Nairobi, Diani, Karen..." />
+          </label>
+          <label>
+            Check-in
+            <input type="date" name="checkin" />
+          </label>
+          <label>
+            Check-out
+            <input type="date" name="checkout" />
+          </label>
+          <label>
+            Guests
+            <input type="number" name="guests" min="1" value="2" />
+          </label>
+          <button class="primary-button" type="submit">Search stays</button>
+        </form>
+      </section>
+
+      <section class="section compact" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Hand-picked homes</p>
+            <h2 id="featured-title">Featured listings</h2>
+          </div>
+          <div class="carousel-controls" aria-label="Featured carousel controls">
+            <button class="icon-button" type="button" data-carousel="prev" aria-label="Previous listing">‹</button>
+            <button class="icon-button" type="button" data-carousel="next" aria-label="Next listing">›</button>
+          </div>
+        </div>
+        <div class="featured-carousel" tabindex="0" aria-label="Featured rental listings"></div>
+      </section>
+
+      <section class="section filters-panel" aria-labelledby="filter-title">
+        <div class="section-heading stacked">
+          <p class="eyebrow">Find your fit</p>
+          <h2 id="filter-title">Filter by stay type and category</h2>
+        </div>
+        <div class="tab-list" role="tablist" aria-label="Stay type filters">
+          <button class="tab active" type="button" data-type="short">Short Stay (Airbnb)</button>
+          <button class="tab" type="button" data-type="long">Long-Term Rental</button>
+        </div>
+        <div class="category-list" aria-label="Category filters">
+          <button class="chip active" type="button" data-category="all">All</button>
+          <button class="chip" type="button" data-category="Apartment">Apartment</button>
+          <button class="chip" type="button" data-category="Villa">Villa</button>
+          <button class="chip" type="button" data-category="Studio">Studio</button>
+          <button class="chip" type="button" data-category="Family Home">Family Home</button>
+          <button class="chip" type="button" data-category="Beachfront">Beachfront</button>
+        </div>
+      </section>
+
+      <section class="section listings-section" id="listings" aria-labelledby="listings-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Live availability</p>
+            <h2 id="listings-title">Browse stays and rental houses</h2>
+          </div>
+          <div class="view-toggle" aria-label="Toggle listing view">
+            <button class="toggle active" type="button" data-view="grid">Grid</button>
+            <button class="toggle" type="button" data-view="map">Map</button>
+          </div>
+        </div>
+
+        <div class="listings-layout">
+          <aside class="filter-sidebar" aria-label="Listing filters">
+            <h3>Refine search</h3>
+            <label>
+              Max price
+              <input id="price-range" type="range" min="80" max="260000" value="260000" />
+              <span id="price-value">Up to KSh 260,000</span>
+            </label>
+            <label>
+              Bedrooms
+              <select id="bedroom-filter">
+                <option value="all">Any bedrooms</option>
+                <option value="1">1+</option>
+                <option value="2">2+</option>
+                <option value="3">3+</option>
+                <option value="4">4+</option>
+              </select>
+            </label>
+            <fieldset>
+              <legend>Amenities</legend>
+              <label><input type="checkbox" value="WiFi" class="amenity-filter" /> WiFi</label>
+              <label><input type="checkbox" value="Parking" class="amenity-filter" /> Parking</label>
+              <label><input type="checkbox" value="Pool" class="amenity-filter" /> Pool</label>
+            </fieldset>
+          </aside>
+
+          <div class="results-panel">
+            <div class="skeleton-grid" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="property-grid" aria-live="polite"></div>
+            <div class="map-view" hidden>
+              <div class="map-card">
+                <span class="map-pin one">Nairobi</span>
+                <span class="map-pin two">Diani</span>
+                <span class="map-pin three">Naivasha</span>
+                <p>Interactive map placeholder ready for Google Maps or Leaflet integration.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section detail-section" id="detail" aria-labelledby="detail-title">
+        <div class="detail-grid">
+          <article class="detail-content">
+            <p class="eyebrow">Property detail</p>
+            <h2 id="detail-title">Sage Ridge Villa, Karen</h2>
+            <div class="gallery" aria-label="Property photo gallery">
+              <img class="main-photo" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80" alt="Modern villa exterior with warm lights" />
+              <div class="thumbs">
+                <button type="button"><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=400&q=80" alt="Living room thumbnail" /></button>
+                <button type="button"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=400&q=80" alt="Bedroom thumbnail" /></button>
+                <button type="button"><img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=400&q=80" alt="Pool thumbnail" /></button>
+              </div>
+            </div>
+            <p>
+              A serene four-bedroom villa tucked into leafy Karen, designed for family stays, executive
+              retreats, and monthly rentals. Enjoy fast WiFi, a heated pool, chef-ready kitchen, and dedicated
+              workspace.
+            </p>
+            <div class="info-columns">
+              <div>
+                <h3>Amenities</h3>
+                <ul class="check-list">
+                  <li>High-speed WiFi</li>
+                  <li>Secure parking</li>
+                  <li>Pool and garden</li>
+                  <li>Weekly housekeeping</li>
+                </ul>
+              </div>
+              <div>
+                <h3>House rules</h3>
+                <ul class="check-list terracotta">
+                  <li>No smoking indoors</li>
+                  <li>Quiet hours after 10 PM</li>
+                  <li>Pets by approval</li>
+                </ul>
+              </div>
+            </div>
+            <div class="calendar-card" aria-label="Availability calendar">
+              <h3>Availability</h3>
+              <div class="calendar-grid"></div>
+            </div>
+            <div class="host-card">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="Host Amina profile" />
+              <div>
+                <h3>Hosted by Amina</h3>
+                <p>Superhost • 7 years hosting • Responds within 10 minutes</p>
+              </div>
+            </div>
+            <div class="reviews">
+              <h3>Reviews & ratings</h3>
+              <article>★★★★★ “Peaceful, spotless, and the M-Pesa checkout was seamless.” — Brian</article>
+              <article>★★★★★ “Perfect for our long family stay in Nairobi.” — Wanjiku</article>
+            </div>
+          </article>
+          <aside class="reserve-card" aria-label="Reservation summary">
+            <p class="rating">★ 4.96 · 128 reviews</p>
+            <h3>KSh 24,500 <span>/ night</span></h3>
+            <label>Check-in <input type="date" /></label>
+            <label>Check-out <input type="date" /></label>
+            <label>Guests <input type="number" min="1" value="3" /></label>
+            <a class="primary-button full" href="#checkout">Reserve</a>
+            <small>No charge until payment confirmation.</small>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section checkout-section" id="checkout" aria-labelledby="checkout-title">
+        <div class="section-heading stacked">
+          <p class="eyebrow">Secure checkout</p>
+          <h2 id="checkout-title">Confirm and pay for your stay</h2>
+        </div>
+        <div class="checkout-grid">
+          <form class="checkout-card" id="booking-form">
+            <h3>Guest details</h3>
+            <label>Name <input required name="name" type="text" placeholder="Your full name" /></label>
+            <label>Email <input required name="email" type="email" placeholder="you@example.com" /></label>
+            <label>Phone <input required name="phone" type="tel" placeholder="2547XXXXXXXX" pattern="2547[0-9]{8}" /></label>
+
+            <h3>Payment section</h3>
+            <div class="payment-tabs" role="tablist" aria-label="Payment methods">
+              <button class="payment-tab active" type="button" data-payment="mpesa">M-Pesa STK Push</button>
+              <button class="payment-tab" type="button" data-payment="card">Card Payment</button>
+            </div>
+
+            <div class="payment-panel" data-panel="mpesa">
+              <label>
+                M-Pesa phone number
+                <input id="mpesa-phone" type="tel" placeholder="2547XXXXXXXX" pattern="2547[0-9]{8}" />
+              </label>
+              <button class="primary-button full" type="button" id="mpesa-pay">Pay via M-Pesa</button>
+              <div class="payment-status" id="payment-status" role="status" aria-live="polite"></div>
+            </div>
+
+            <div class="payment-panel" data-panel="card" hidden>
+              <label>Card number <input type="text" placeholder="4242 4242 4242 4242" /></label>
+              <div class="two-cols">
+                <label>Expiry <input type="text" placeholder="MM/YY" /></label>
+                <label>CVC <input type="text" placeholder="123" /></label>
+              </div>
+              <button class="secondary-button full" type="button" id="card-pay">Pay with card</button>
+            </div>
+          </form>
+
+          <aside class="summary-card" aria-label="Booking summary">
+            <h3>Booking summary</h3>
+            <p><strong>Sage Ridge Villa</strong></p>
+            <p>May 20 – May 24, 2026 · 3 guests</p>
+            <dl>
+              <div><dt>KSh 24,500 × 4 nights</dt><dd>KSh 98,000</dd></div>
+              <div><dt>Cleaning fee</dt><dd>KSh 4,500</dd></div>
+              <div><dt>Service fee</dt><dd>KSh 3,500</dd></div>
+              <div class="total"><dt>Total</dt><dd>KSh 106,000</dd></div>
+            </dl>
+            <p class="fine-print">Backend endpoint: <code>POST /api/mpesa/stk-push</code></p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section confirmation-section" id="confirmation" aria-labelledby="confirmation-title" hidden>
+        <div class="confirmation-card">
+          <span class="success-icon">✓</span>
+          <p class="eyebrow">Booking confirmed</p>
+          <h2 id="confirmation-title">Your StayEase reservation is set.</h2>
+          <div class="confirmation-details"></div>
+          <div class="hero-actions centered">
+            <button class="secondary-button" type="button" id="download-receipt">Download receipt</button>
+            <button class="secondary-button" type="button" id="email-receipt">Email receipt</button>
+            <a class="primary-button" href="#listings">Explore More</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dashboard-section" id="dashboard" aria-labelledby="dashboard-title">
+        <div class="section-heading stacked">
+          <p class="eyebrow">Guest dashboard</p>
+          <h2 id="dashboard-title">Manage every StayEase trip</h2>
+        </div>
+        <div class="dashboard-grid">
+          <article class="dashboard-card"><h3>Upcoming</h3><p>2 bookings</p><span>Sage Ridge Villa · Diani Pearl Studio</span></article>
+          <article class="dashboard-card"><h3>Past</h3><p>8 stays</p><span>Receipts and reviews ready</span></article>
+          <article class="dashboard-card"><h3>Cancelled</h3><p>1 booking</p><span>Refund completed</span></article>
+          <article class="dashboard-card"><h3>Wishlist</h3><p>14 saved homes</p><span>Beachfront, villas, family homes</span></article>
+          <article class="dashboard-card"><h3>Profile</h3><p>Verified</p><span>Update details and payment preferences</span></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>StayEase</strong>
+        <p>Airy bookings for short stays and long-term homes.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#listings">Listings</a>
+        <a href="#checkout">M-Pesa checkout</a>
+      </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
