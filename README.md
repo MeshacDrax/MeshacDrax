@@ -8,11 +8,13 @@ I build web applications for schools and businesses. I’m especially interested
 
 ## Selected work
 
+Each project title opens a case study with the design decisions behind it.
+
 | Project | What I built | Technologies |
 | --- | --- | --- |
-| [Lela Secondary School](https://github.com/MeshacDrax/Lela-Secondary-School) | Role-based access for staff and families, attendance, results and fee records. I tested recovery from encrypted backups in an isolated database. | React, TypeScript, Express, PostgreSQL |
-| [Ckays Coffee House](https://github.com/MeshacDrax/Ckays-Full-Website) · [Live site](https://ckays-coffee-restaurant.vercel.app/) | A restaurant menu and ordering workflow with order tracking and a staff dashboard. | React, Node.js, MySQL |
-| [PostPilot AI](https://github.com/MeshacDrax/PostPilot-AI) | A writing workspace for comparing drafts, saving posts and planning a publishing calendar. | TypeScript, React, Prisma, MySQL |
+| [Lela Secondary School](https://okore-meshackportfolio.vercel.app/projects/lela-secondary-school) · [Code](https://github.com/MeshacDrax/Lela-Secondary-School) | Role-based access for staff and families, attendance, results and fee records. I tested recovery from encrypted backups in an isolated database. | React, TypeScript, Express, PostgreSQL |
+| [Ckays Coffee House](https://okore-meshackportfolio.vercel.app/projects/ckays-coffee-house) · [Code](https://github.com/MeshacDrax/Ckays-Full-Website) · [Live site](https://ckays-coffee-restaurant.vercel.app/) | A restaurant menu and ordering workflow with order tracking and a staff dashboard. | React, Node.js, MySQL |
+| [PostPilot AI](https://okore-meshackportfolio.vercel.app/projects/postpilot-ai) · [Code](https://github.com/MeshacDrax/PostPilot-AI) | A writing workspace for comparing drafts, saving posts and planning a publishing calendar. | TypeScript, React, Prisma, MySQL |
 
 ## Background
 
