@@ -1,10 +1,10 @@
 # Okore Meshack Adhanja
 
-**Full-stack developer and ICT professional based in Kisumu, Kenya**
+**Vibe Coder and ICT professional based in Kisumu, Kenya**
 
 I build web applications for schools and businesses. I’m especially interested in how people use the same data in different ways. At Lela Secondary School, for example, a payment recorded by the accountant updates the balance a family sees in its portal.
 
-[Portfolio](https://okore-meshackportfolio.vercel.app/) · [Résumé](https://okore-meshackportfolio.vercel.app/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/okoremeshack/) · [Email](mailto:mdprints37@gmail.com)
+[View my live portfolio](https://okore-meshackportfolio.vercel.app/) · [Résumé](https://okore-meshackportfolio.vercel.app/cv.pdf) · [LinkedIn](https://www.linkedin.com/in/okoremeshack/) · [Email](mailto:mdprints37@gmail.com)
 
 ## Selected work
 
